@@ -2,7 +2,7 @@
 
 [Installation](Installation-guide)
 
-[Getting started](/Getting-started)
+[Getting started](Getting-started)
 
 [Mod settings](Mod-settings)
 
